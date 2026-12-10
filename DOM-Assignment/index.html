@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+
+    <!-- Connect the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Information</h1>
+
+        <!-- Student input fields -->
+        <label for="firstNameInput">First Name</label>
+        <input type="text" id="firstNameInput">
+
+        <label for="lastNameInput">Last Name</label>
+        <input type="text" id="lastNameInput">
+
+        <label for="languageInput">Favorite Programming Language</label>
+        <input type="text" id="languageInput">
+
+        <!-- Submit button -->
+        <button type="button" id="submitButton">Submit</button>
+
+        <!-- Display submitted information -->
+        <div class="output">
+            <h2>Submitted Information</h2>
+
+            <p>First Name: <span id="firstNameOutput"></span></p>
+
+            <p>Last Name: <span id="lastNameOutput"></span></p>
+
+            <p>Favorite Programming Language:
+                <span id="languageOutput"></span>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Load JavaScript after the HTML elements -->
+    <script src="script.js"></script>
+
+</body>
+</html>
